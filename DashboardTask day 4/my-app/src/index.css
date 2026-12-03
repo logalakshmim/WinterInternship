@@ -1,0 +1,119 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.layout {
+    display: flex;
+    min-block-size: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    inline-size: 230px;
+    background-color: #1e293b;
+    color: white;
+    padding: 25px 15px;
+}
+
+.sidebar h2 {
+    margin-block-end: 35px;
+    text-align: center;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    padding: 13px;
+    border-radius: 6px;
+}
+
+.nav-link:hover {
+    background-color: #334155;
+}
+
+/* Active Navigation */
+
+.nav-link.active {
+    background-color: #2563eb;
+    font-weight: bold;
+}
+
+/* Main Content */
+
+.main-content {
+    flex: 1;
+    padding: 35px;
+}
+
+.home-page h1,
+.tasks-page h1 {
+    margin-block-end: 15px;
+    color: #1e293b;
+}
+
+.home-page p,
+.tasks-page p {
+    color: #64748b;
+    margin-block-end: 20px;
+}
+
+/* Dashboard Card */
+
+.dashboard-card {
+    background-color: white;
+    padding: 25px;
+    margin-block-start: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.dashboard-card h2 {
+    margin-block-end: 15px;
+}
+
+/* Table */
+
+table {
+    inline-size: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    margin-block-start: 25px;
+}
+
+th, td {
+    padding: 15px;
+    text-align: start;
+    border-block-end: 1px solid #ddd;
+}
+
+th {
+    background-color: #1e293b;
+    color: white;
+}
+
+.completed {
+    color: green;
+    font-weight: bold;
+}
+
+.pending {
+    color: #d97706;
+    font-weight: bold;
+}
